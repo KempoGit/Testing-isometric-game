@@ -879,7 +879,8 @@ PrefabInstance:
       propertyPath: m_MoveAction
       value: 
       objectReference: {fileID: 812635035}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4067971408867018974, guid: e2f4cc88b40cc4b1aab5144af8aff902, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
